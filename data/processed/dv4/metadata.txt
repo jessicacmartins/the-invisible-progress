@@ -1,0 +1,17 @@
+Undernourishment by continent (2001-2021)
+-
+Data source: Our World in Data - Share of people who are undernourished (Food and Agriculture Organization of the United Nations, 2025)
+https://ourworldindata.org/grapher/prevalence-of-undernourishment
+Continents and population: Our World in Data
+Description: share of the population that does not get enough calories for a normal, active and healthy life, for the world and the 6 continents, 2001-2021.
+Continent values are population-weighted averages of their countries. FAO reports values below 2.5% as 2.5%.
+
+
+region
+Continent as defined by Our World in Data, or "World"
+
+year
+Calendar year
+
+undernourished_pct
+Share of the population that is undernourished, in % (rounded to 1 decimal)

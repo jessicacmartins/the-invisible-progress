@@ -1,0 +1,28 @@
+{
+  "chart": {
+    "title": "Reported cases of measles",
+    "citation": "World Health Organization – Global Health Observatory (2026)",
+    "originalChartUrl": "https://ourworldindata.org/grapher/reported-cases-of-measles?v=1&csvType=full&useColumnShortNames=false",
+    "selection": [
+      "World"
+    ]
+  },
+  "columns": {
+    "Measles - number of reported cases": {
+      "titleShort": "Measles - number of reported cases",
+      "titleLong": "Measles - number of reported cases",
+      "unit": "Cases",
+      "timespan": "1974-2024",
+      "type": "Integer",
+      "owidVariableId": 1247281,
+      "shortName": "measles__number_of_reported_cases",
+      "lastUpdated": "2026-05-22",
+      "nextUpdate": "2027-05-22",
+      "citationShort": "World Health Organization – Global Health Observatory (2026) – with minor processing by Our World in Data",
+      "citationLong": "World Health Organization – Global Health Observatory (2026) – with minor processing by Our World in Data. “Measles - number of reported cases – WHO” [dataset]. World Health Organization, “Global Health Observatory” [original data].",
+      "fullMetadata": "https://api.ourworldindata.org/v1/indicators/1247281.metadata.json"
+    }
+  },
+  "dateDownloaded": "2026-11-24",
+  "activeFilters": {}
+}

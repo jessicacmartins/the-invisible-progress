@@ -1,0 +1,17 @@
+Women's education by continent (1990-2021)
+-
+Data source: Our World in Data - Average years of schooling among women (UNDP, Human Development Report 2025; original data from Barro and Lee 2018, UNESCO Institute for Statistics, DHS and MICS surveys, Eurostat)
+https://ourworldindata.org/grapher/mean-years-of-schooling-female
+Continents and population: Our World in Data
+Description: average number of years women aged 25 and older spent in formal education (repeated grades not counted), for the world and the 6 continents, 1990-2021.
+World values come directly from the source. Continent values are averages of their countries, where bigger countries count more. Some countries only have data from around 2000 (e.g. Ethiopia). To stop the continent lines from jumping when such a country appears, the lines were built backwards from 2021, using for each year only the change in countries that have data in both years.
+
+
+region
+Continent as defined by Our World in Data, or "World"
+
+year
+Calendar year
+
+women_schooling_years
+Average years of schooling of women aged 25+, in years (rounded to 2 decimals)

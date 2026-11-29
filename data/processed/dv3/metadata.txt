@@ -1,0 +1,28 @@
+Vaccination and measles by continent (1990-2021)
+-
+Data source: Our World in Data - Share of one-year-olds vaccinated against diphtheria, tetanus and pertussis (WHO & UNICEF)
+https://ourworldindata.org/grapher/share-of-children-immunized-dtp3
+Our World in Data - Reported cases of measles (World Health Organization)
+https://ourworldindata.org/grapher/reported-cases-of-measles
+Continents and population: Our World in Data
+Description: vaccine coverage and measles cases for the world and the 6 continents, 1990-2021.
+Continent coverage is a population-weighted average of its countries. Measles cases per million use only the countries that reported cases that year.
+
+
+region
+Continent as defined by Our World in Data, or "World"
+
+year
+Calendar year
+
+dtp3_coverage
+Share of one-year-olds who received three doses of the diphtheria-tetanus-pertussis vaccine, in % (rounded to 1 decimal)
+
+measles_cases
+Number of measles cases reported to the World Health Organization
+
+measles_per_million
+Reported measles cases per million people (rounded to 1 decimal)
+
+measles_per_million_3yr
+3-year average of measles_per_million (year before, year, year after; only 2 years at the edges). This is the value shown in the chart.

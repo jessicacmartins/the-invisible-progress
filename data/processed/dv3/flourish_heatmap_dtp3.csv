@@ -1,0 +1,226 @@
+region,year,dtp3_coverage,year_label
+World,1990,76,1990
+World,1991,71,1991
+World,1992,69,1992
+World,1993,69,1993
+World,1994,72,1994
+World,1995,72,1995
+World,1996,72,1996
+World,1997,71,1997
+World,1998,71,1998
+World,1999,71,1999
+World,2000,72,2000
+World,2001,72,2001
+World,2002,72,2002
+World,2003,74,2003
+World,2004,76,2004
+World,2005,77,2005
+World,2006,78,2006
+World,2007,78,2007
+World,2008,81,2008
+World,2009,83,2009
+World,2010,83,2010
+World,2011,84,2011
+World,2012,84,2012
+World,2013,84,2013
+World,2014,84,2014
+World,2015,85,2015
+World,2016,86,2016
+World,2017,86,2017
+World,2018,86,2018
+World,2019,86,2019
+World,2020,83,2020
+World,2021,81,2021
+ ,1990,0,
+Africa,1990,63,1990
+Africa,1991,56,1991
+Africa,1992,57,1992
+Africa,1993,57,1993
+Africa,1994,61,1994
+Africa,1995,60,1995
+Africa,1996,59,1996
+Africa,1997,58,1997
+Africa,1998,57,1998
+Africa,1999,58,1999
+Africa,2000,60,2000
+Africa,2001,60,2001
+Africa,2002,61,2002
+Africa,2003,63,2003
+Africa,2004,66,2004
+Africa,2005,69,2005
+Africa,2006,71,2006
+Africa,2007,72,2007
+Africa,2008,74,2008
+Africa,2009,77,2009
+Africa,2010,76,2010
+Africa,2011,76,2011
+Africa,2012,74,2012
+Africa,2013,74,2013
+Africa,2014,75,2014
+Africa,2015,75,2015
+Africa,2016,77,2016
+Africa,2017,77,2017
+Africa,2018,79,2018
+Africa,2019,80,2019
+Africa,2020,78,2020
+Africa,2021,75,2021
+Asia,1990,82,1990
+Asia,1991,77,1991
+Asia,1992,75,1992
+Asia,1993,75,1993
+Asia,1994,76,1994
+Asia,1995,76,1995
+Asia,1996,76,1996
+Asia,1997,75,1997
+Asia,1998,75,1998
+Asia,1999,75,1999
+Asia,2000,76,2000
+Asia,2001,77,2001
+Asia,2002,76,2002
+Asia,2003,77,2003
+Asia,2004,79,2004
+Asia,2005,80,2005
+Asia,2006,82,2006
+Asia,2007,81,2007
+Asia,2008,84,2008
+Asia,2009,87,2009
+Asia,2010,88,2010
+Asia,2011,90,2011
+Asia,2012,90,2012
+Asia,2013,89,2013
+Asia,2014,91,2014
+Asia,2015,91,2015
+Asia,2016,92,2016
+Asia,2017,92,2017
+Asia,2018,92,2018
+Asia,2019,93,2019
+Asia,2020,90,2020
+Asia,2021,88,2021
+Europe,1990,87,1990
+Europe,1991,90,1991
+Europe,1992,87,1992
+Europe,1993,86,1993
+Europe,1994,90,1994
+Europe,1995,89,1995
+Europe,1996,92,1996
+Europe,1997,93,1997
+Europe,1998,93,1998
+Europe,1999,95,1999
+Europe,2000,94,2000
+Europe,2001,95,2001
+Europe,2002,96,2002
+Europe,2003,95,2003
+Europe,2004,96,2004
+Europe,2005,96,2005
+Europe,2006,97,2006
+Europe,2007,97,2007
+Europe,2008,96,2008
+Europe,2009,95,2009
+Europe,2010,94,2010
+Europe,2011,93,2011
+Europe,2012,95,2012
+Europe,2013,94,2013
+Europe,2014,91,2014
+Europe,2015,91,2015
+Europe,2016,90,2016
+Europe,2017,92,2017
+Europe,2018,93,2018
+Europe,2019,94,2019
+Europe,2020,94,2020
+Europe,2021,93,2021
+North America,1990,81,1990
+North America,1991,85,1991
+North America,1992,84,1992
+North America,1993,86,1993
+North America,1994,91,1994
+North America,1995,92,1995
+North America,1996,92,1996
+North America,1997,93,1997
+North America,1998,94,1998
+North America,1999,94,1999
+North America,2000,93,2000
+North America,2001,93,2001
+North America,2002,93,2002
+North America,2003,94,2003
+North America,2004,94,2004
+North America,2005,95,2005
+North America,2006,95,2006
+North America,2007,95,2007
+North America,2008,95,2008
+North America,2009,94,2009
+North America,2010,94,2010
+North America,2011,94,2011
+North America,2012,94,2012
+North America,2013,91,2013
+North America,2014,92,2014
+North America,2015,92,2015
+North America,2016,93,2016
+North America,2017,91,2017
+North America,2018,92,2018
+North America,2019,90,2019
+North America,2020,88,2020
+North America,2021,89,2021
+South America,1990,72,1990
+South America,1991,77,1991
+South America,1992,75,1992
+South America,1993,78,1993
+South America,1994,77,1994
+South America,1995,82,1995
+South America,1996,79,1996
+South America,1997,80,1997
+South America,1998,85,1998
+South America,1999,89,1999
+South America,2000,91,2000
+South America,2001,90,2001
+South America,2002,92,2002
+South America,2003,94,2003
+South America,2004,95,2004
+South America,2005,95,2005
+South America,2006,94,2006
+South America,2007,94,2007
+South America,2008,93,2008
+South America,2009,95,2009
+South America,2010,94,2010
+South America,2011,94,2011
+South America,2012,92,2012
+South America,2013,93,2013
+South America,2014,91,2014
+South America,2015,93,2015
+South America,2016,89,2016
+South America,2017,84,2017
+South America,2018,86,2018
+South America,2019,78,2019
+South America,2020,76,2020
+South America,2021,74,2021
+Oceania,1990,90,1990
+Oceania,1991,87,1991
+Oceania,1992,84,1992
+Oceania,1993,84,1993
+Oceania,1994,83,1994
+Oceania,1995,82,1995
+Oceania,1996,81,1996
+Oceania,1997,73,1997
+Oceania,1998,78,1998
+Oceania,1999,83,1999
+Oceania,2000,84,2000
+Oceania,2001,84,2001
+Oceania,2002,86,2002
+Oceania,2003,88,2003
+Oceania,2004,85,2004
+Oceania,2005,87,2005
+Oceania,2006,87,2006
+Oceania,2007,86,2007
+Oceania,2008,84,2008
+Oceania,2009,86,2009
+Oceania,2010,84,2010
+Oceania,2011,85,2011
+Oceania,2012,85,2012
+Oceania,2013,84,2013
+Oceania,2014,83,2014
+Oceania,2015,83,2015
+Oceania,2016,83,2016
+Oceania,2017,81,2017
+Oceania,2018,81,2018
+Oceania,2019,81,2019
+Oceania,2020,82,2020
+Oceania,2021,80,2021

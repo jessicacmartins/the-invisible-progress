@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Vaccination and measles | Data visualization course</title>
+		<meta name="description" content="Visualization protocol - Vaccine coverage and measles cases by continent, 1990-2021">
+		<meta name="author" content="Vincenzo Caia, Jéssica Martins, Marco Oggioni, Camilla Rossotti">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="theme-color" content="black">
+		<meta name="msapplication-navbutton-color" content="black">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black">
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">
+	</head>
+	<body>
+		<div id="topbar">
+			<nav>
+				<div class="go_home">
+					<a href="../../../../" title="Go back home">
+						<span>←</span>
+						<span>Data visualization course</span>
+					</a>
+				</div>
+			</nav>
+		</div>
+		<main style="width: 100%;">
+			<header class="protocol">
+				<span>
+					<a href="../../../../" title="Go back">← Back</a>
+				</span>
+				<h1>Vaccine coverage of one-year-olds and reported measles cases, 1990–2021</h1>
+				<h2>Visualization protocol</h2>
+			</header>
+			<article>
+				<section>
+					<h4>Timestamp</h4>
+					<p>29 November 2026</p><br/>
+
+					<h4>Data source</h4>
+					<p><a href="https://ourworldindata.org/grapher/share-of-children-immunized-dtp3">Our World in Data – Share of one-year-olds vaccinated against diphtheria, tetanus and pertussis (WHO &amp; UNICEF)</a></p>
+					<p><a href="https://ourworldindata.org/grapher/reported-cases-of-measles">Our World in Data – Reported cases of measles (World Health Organization)</a></p>
+					<p><a href="https://ourworldindata.org/grapher/continents-according-to-our-world-in-data">Our World in Data – Continents</a> and <a href="https://github.com/owid/co2-data">Our World in Data – Population</a></p><br/>
+
+					<h4>Dataset</h4>
+					<p>
+						<a href="../../dv3_vaccination.zip">Download the dataset and the metadata</a>
+					</p><br/>
+
+					<h4>Protocol</h4>
+					<ol style="font-size: 1.3rem;">
+						<li><strong>Download.</strong> Two datasets were downloaded from Our World in Data: DTP vaccine coverage of one-year-olds and reported measles cases.</li>
+						<li><strong>Period.</strong> Only the years 1990–2021 were kept.</li>
+						<li><strong>World.</strong> For vaccine coverage, the "World" values were taken directly from the dataset.</li>
+						<li><strong>Continents.</strong> Vaccine coverage for each continent was calculated as an average of its countries, weighted by population.</li>
+						<li><strong>Cases per million.</strong> For measles, the cases of each continent were added up and divided by its population.</li>
+						<li><strong>3-year average.</strong> A 3-year average was used for measles, because the yearly numbers jump a lot.</li>
+						<li><strong>Check and save.</strong> The data was checked for missing values and saved as a TSV file with a metadata file, zipped together.</li>
+						<li><strong>Chart type.</strong> Heatmaps were chosen instead of line charts, because the lines crossed too much and were hard to read.</li>
+						<li><strong>Heatmaps.</strong> Two heatmaps were built in Flourish with the same rows (world and continents) and the same years, shown one under the other.</li>
+						<li><strong>Colours.</strong> Blue steps of 10 points were used for vaccination, and red steps that grow with the values for measles.</li>
+						<li><strong>COVID-19.</strong> The 2020–2021 values are explained in the footnote of each chart.</li>
+					</ol>
+				</section>
+			</article>
+		</main>
+	</body>
+</html>

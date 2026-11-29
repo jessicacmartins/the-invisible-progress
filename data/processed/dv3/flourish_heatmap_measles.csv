@@ -1,0 +1,226 @@
+region,year,measles_per_million_3yr,year_label
+World,1990,263,1990
+World,1991,271,1991
+World,1992,255,1992
+World,1993,224,1993
+World,1994,172,1994
+World,1995,154,1995
+World,1996,145,1996
+World,1997,141,1997
+World,1998,134,1998
+World,1999,133,1999
+World,2000,140,2000
+World,2001,127,2001
+World,2002,115,2002
+World,2003,94,2003
+World,2004,94,2004
+World,2005,76,2005
+World,2006,64,2006
+World,2007,47,2007
+World,2008,42,2008
+World,2009,44,2009
+World,2010,47,2010
+World,2011,44,2011
+World,2012,40,2012
+World,2013,36,2013
+World,2014,36,2014
+World,2015,29,2015
+World,2016,24,2016
+World,2017,29,2017
+World,2018,63,2018
+World,2019,62,2019
+World,2020,52,2020
+World,2021,19,2021
+ ,1990,-1,
+Africa,1990,822,1990
+Africa,1991,861,1991
+Africa,1992,793,1992
+Africa,1993,728,1993
+Africa,1994,589,1994
+Africa,1995,610,1995
+Africa,1996,537,1996
+Africa,1997,537,1997
+Africa,1998,525,1998
+Africa,1999,618,1999
+Africa,2000,645,2000
+Africa,2001,551,2001
+Africa,2002,484,2002
+Africa,2003,374,2003
+Africa,2004,376,2004
+Africa,2005,249,2005
+Africa,2006,185,2006
+Africa,2007,77,2007
+Africa,2008,69,2008
+Africa,2009,104,2009
+Africa,2010,158,2010
+Africa,2011,170,2011
+Africa,2012,158,2012
+Africa,2013,115,2013
+Africa,2014,95,2014
+Africa,2015,54,2015
+Africa,2016,56,2016
+Africa,2017,72,2017
+Africa,2018,222,2018
+Africa,2019,226,2019
+Africa,2020,216,2020
+Africa,2021,85,2021
+Asia,1990,141,1990
+Asia,1991,141,1991
+Asia,1992,132,1992
+Asia,1993,117,1993
+Asia,1994,90,1994
+Asia,1995,74,1995
+Asia,1996,68,1996
+Asia,1997,71,1997
+Asia,1998,70,1998
+Asia,1999,70,1999
+Asia,2000,74,2000
+Asia,2001,73,2001
+Asia,2002,67,2002
+Asia,2003,61,2003
+Asia,2004,64,2004
+Asia,2005,62,2005
+Asia,2006,58,2006
+Asia,2007,54,2007
+Asia,2008,50,2008
+Asia,2009,42,2009
+Asia,2010,32,2010
+Asia,2011,21,2011
+Asia,2012,19,2012
+Asia,2013,25,2013
+Asia,2014,31,2014
+Asia,2015,31,2015
+Asia,2016,21,2016
+Asia,2017,19,2017
+Asia,2018,22,2018
+Asia,2019,21,2019
+Asia,2020,14,2020
+Asia,2021,6,2021
+Europe,1990,349,1990
+Europe,1991,389,1991
+Europe,1992,445,1992
+Europe,1993,385,1993
+Europe,1994,301,1994
+Europe,1995,230,1995
+Europe,1996,246,1996
+Europe,1997,196,1997
+Europe,1998,130,1998
+Europe,1999,46,1999
+Europe,2000,40,2000
+Europe,2001,44,2001
+Europe,2002,42,2002
+Europe,2003,29,2003
+Europe,2004,17,2004
+Europe,2005,32,2005
+Europe,2006,31,2006
+Europe,2007,30,2007
+Europe,2008,10,2008
+Europe,2009,21,2009
+Europe,2010,34,2010
+Europe,2011,44,2011
+Europe,2012,36,2012
+Europe,2013,25,2013
+Europe,2014,15,2014
+Europe,2015,11,2015
+Europe,2016,16,2016
+Europe,2017,49,2017
+Europe,2018,83,2018
+Europe,2019,74,2019
+Europe,2020,38,2020
+Europe,2021,2,2021
+North America,1990,194,1990
+North America,1991,145,1991
+North America,1992,50,1992
+North America,1993,21,1993
+North America,1994,8,1994
+North America,1995,4,1995
+North America,1996,3,1996
+North America,1997,1,1997
+North America,1998,1,1998
+North America,1999,2,1999
+North America,2000,2,2000
+North America,2001,1,2001
+North America,2002,0,2002
+North America,2003,0,2003
+North America,2004,0,2004
+North America,2005,0,2005
+North America,2006,0,2006
+North America,2007,0,2007
+North America,2008,0,2008
+North America,2009,0,2009
+North America,2010,1,2010
+North America,2011,1,2011
+North America,2012,1,2012
+North America,2013,1,2013
+North America,2014,1,2014
+North America,2015,1,2015
+North America,2016,0,2016
+North America,2017,0,2017
+North America,2018,0,2018
+North America,2019,1,2019
+North America,2020,1,2020
+North America,2021,1,2021
+South America,1990,355,1990
+South America,1991,326,1991
+South America,1992,276,1992
+South America,1993,166,1993
+South America,1994,82,1994
+South America,1995,28,1995
+South America,1996,58,1996
+South America,1997,68,1997
+South America,1998,70,1998
+South America,1999,17,1999
+South America,2000,3,2000
+South America,2001,3,2001
+South America,2002,2,2002
+South America,2003,2,2003
+South America,2004,0,2004
+South America,2005,0,2005
+South America,2006,0,2006
+South America,2007,0,2007
+South America,2008,0,2008
+South America,2009,0,2009
+South America,2010,0,2010
+South America,2011,0,2011
+South America,2012,0,2012
+South America,2013,1,2013
+South America,2014,1,2014
+South America,2015,1,2015
+South America,2016,1,2016
+South America,2017,13,2017
+South America,2018,30,2018
+South America,2019,36,2019
+South America,2020,24,2020
+South America,2021,11,2021
+Oceania,1990,408,1990
+Oceania,1991,463,1991
+Oceania,1992,552,1992
+Oceania,1993,534,1993
+Oceania,1994,415,1994
+Oceania,1995,280,1995
+Oceania,1996,189,1996
+Oceania,1997,140,1997
+Oceania,1998,172,1998
+Oceania,1999,184,1999
+Oceania,2000,205,2000
+Oceania,2001,321,2001
+Oceania,2002,296,2002
+Oceania,2003,267,2003
+Oceania,2004,87,2004
+Oceania,2005,33,2005
+Oceania,2006,17,2006
+Oceania,2007,5,2007
+Oceania,2008,4,2008
+Oceania,2009,5,2009
+Oceania,2010,11,2010
+Oceania,2011,11,2011
+Oceania,2012,11,2012
+Oceania,2013,32,2013
+Oceania,2014,30,2014
+Oceania,2015,31,2015
+Oceania,2016,4,2016
+Oceania,2017,4,2017
+Oceania,2018,73,2018
+Oceania,2019,72,2019
+Oceania,2020,71,2020
+Oceania,2021,1,2021

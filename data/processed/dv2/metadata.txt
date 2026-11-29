@@ -1,0 +1,30 @@
+Child mortality and life expectancy by country (1990-2021)
+-
+Data source: Our World in Data - Child mortality rate (Gapminder 2015; UN Inter-agency Group for Child Mortality Estimation 2025)
+https://ourworldindata.org/grapher/child-mortality
+Our World in Data - Life expectancy (UN World Population Prospects 2024 and others)
+https://ourworldindata.org/grapher/life-expectancy
+Continents and population: Our World in Data
+Description: one row per country and year, 1990-2021. Only countries with data for every year are included.
+
+
+country
+Country name
+
+iso_code
+ISO 3166-1 alpha-3 country code
+
+continent
+Continent as defined by Our World in Data
+
+year
+Calendar year
+
+child_mortality
+Under-five mortality rate: share of newborns who die before reaching the age of five, in % (deaths per 100 live births)
+
+life_expectancy
+Period life expectancy at birth, in years (rounded to 1 decimal)
+
+population
+Total population of the country in that year

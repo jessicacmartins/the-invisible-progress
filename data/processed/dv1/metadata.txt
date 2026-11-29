@@ -1,0 +1,40 @@
+Life expectancy by continent (1990-2021)
+-
+Data source: Our World in Data - Life expectancy (UN World Population Prospects 2024 and others)
+https://ourworldindata.org/grapher/life-expectancy
+Continents and population: Our World in Data
+https://ourworldindata.org/grapher/continents-according-to-our-world-in-data
+https://github.com/owid/co2-data
+Description: period life expectancy at birth for the 6 continents and the world average, 1990-2021.
+Continent values are population-weighted averages of their countries.
+Files: dataset.tsv (continents + world, line chart) and dataset_countries.tsv (countries, map).
+
+
+--- dataset.tsv ---
+
+region
+Continent as defined by Our World in Data, or "World" for the global average
+
+year
+Calendar year
+
+life_expectancy
+Period life expectancy at birth, in years (rounded to 1 decimal). Number of years a newborn would live if the death rates of that year stayed the same for its whole life.
+
+
+--- dataset_countries.tsv ---
+
+country
+Country name
+
+iso_code
+ISO 3166-1 alpha-3 country code (used by Tableau to place the country on the map)
+
+continent
+Continent as defined by Our World in Data
+
+year
+Calendar year
+
+life_expectancy
+Period life expectancy at birth, in years (rounded to 1 decimal)

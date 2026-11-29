@@ -1,0 +1,136 @@
+/* =========================================================
+   The Invisible Progress — page style
+   Simple, white, newspaper-like. Charts are Flourish embeds.
+   Colours come from the charts: black for World,
+   the continent colours where a number is about a continent.
+   ========================================================= */
+
+:root {
+	--ink: #1b1b1b;
+	--muted: #6b6b6b;
+	--line: #dedede;
+	--paper: #ffffff;
+	--soft: #f6f6f4;
+	--africa: #E69F00;
+	--namerica: #CC79A7;
+	--oceania: #6A3D9A;
+	--serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+	--sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+	--text: 680px;
+	--wide: 1040px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+body {
+	margin: 0; background: var(--paper); color: var(--ink);
+	font-family: var(--serif); font-size: 19px; line-height: 1.6;
+	-webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+img { max-width: 100%; height: auto; }
+
+/* ---------- top bar ---------- */
+#topbar {
+	position: fixed; top: 0; left: 0; right: 0; z-index: 999; height: 3.2rem;
+	display: flex; align-items: center; justify-content: space-between; padding: 0 4%;
+	background: rgba(255,255,255,0.95); border-bottom: 1px solid transparent;
+	font-family: var(--sans); font-size: 0.85rem; transition: border-color .3s;
+}
+#topbar.scrolled { border-bottom-color: var(--line); }
+#topbar a { text-decoration: none; color: var(--muted); }
+#topbar a:hover, #topbar a.active { color: var(--ink); }
+#topbar .chapters { display: flex; gap: 1.4rem; list-style: none; margin: 0; padding: 0; }
+#topbar .chapters a.active { font-weight: 600; }
+#progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0; background: var(--ink); }
+
+/* ---------- header ---------- */
+.hero {
+	min-height: 100vh; max-width: var(--wide); margin: 0 auto;
+	display: flex; flex-direction: column; justify-content: center;
+	padding: 5rem 1.5rem 4rem;
+}
+.course { font-family: var(--sans); font-size: 0.9rem; color: var(--muted); margin: 0 0 1rem; }
+.hero h1 {
+	font-weight: 600; font-size: clamp(2.6rem, 7vw, 5.2rem); line-height: 1.05;
+	letter-spacing: -0.01em; margin: 0 0 0.6rem;
+}
+.hero h2 { font-weight: 400; font-size: clamp(1.25rem, 2.4vw, 1.75rem); color: var(--muted); margin: 0 0 2.5rem; }
+.hero-chart { width: 100%; max-width: 820px; margin: 0 0 1rem; }
+.hero-chart svg { width: 100%; height: auto; overflow: visible; display: block; }
+.hero-chart .hl-line { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
+.hero-chart .hl-dot { fill: var(--ink); opacity: 0; transition: opacity .4s ease 2.2s; }
+.hero-chart .hl-label { font-family: var(--sans); font-size: 13px; fill: var(--muted); opacity: 0; transition: opacity .6s ease 2.3s; }
+.hero-chart .hl-covid { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; fill: none; }
+.hero-chart .hl-big { font-family: var(--serif); font-size: 28px; fill: var(--ink); }
+.hero-chart.drawn .hl-dot, .hero-chart.drawn .hl-label { opacity: 1; }
+.hero-caption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin: 0 0 2.5rem; }
+.authors { font-family: var(--sans); font-weight: 400; font-size: 1rem; margin: 0 0 2rem; }
+.down { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); text-decoration: none; }
+.down:hover { color: var(--ink); }
+
+/* ---------- sections ---------- */
+.chapter { padding: 6rem 1.5rem 2rem; border-top: 1px solid var(--line); }
+.chapter > * { max-width: var(--text); margin-left: auto; margin-right: auto; }
+.chapter > .wide { max-width: var(--wide); }
+.chapter-num { font-family: var(--sans); font-size: 1rem; color: var(--muted); margin-bottom: 0.3rem; }
+.chapter h2 {
+	font-weight: 600; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.15;
+	margin-top: 0; margin-bottom: 1.4rem;
+}
+.chapter p { margin-top: 0; margin-bottom: 1.1rem; }
+.chapter p a { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- key numbers ---------- */
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1.5rem; margin-top: 2rem; margin-bottom: 2.5rem; }
+.stat { border-top: 3px solid var(--c, var(--ink)); padding-top: 0.7rem; }
+.stat .value { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 600; line-height: 1.1; white-space: nowrap; }
+.stat .value .sep { font-weight: 400; color: var(--muted); font-size: 0.65em; padding: 0 0.2em; }
+.stat .label { font-family: var(--sans); font-size: 0.88rem; color: var(--muted); margin-top: 0.35rem; line-height: 1.4; }
+
+/* ---------- charts and links ---------- */
+.chart { margin-top: 2rem; margin-bottom: 0.5rem; }
+.chart + .chart { margin-top: 3rem; }
+.downloads { display: flex; flex-wrap: wrap; gap: 1.5rem; font-family: var(--sans); font-size: 0.88rem; margin-top: 0.8rem; margin-bottom: 2rem; }
+.downloads a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.downloads a:hover { color: var(--ink); }
+
+/* ---------- three areas ---------- */
+.areas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 2rem; }
+.area h3 { font-size: 1.3rem; font-weight: 600; margin: 0 0 0.3rem; }
+.area h3 a { text-decoration: none; }
+.area h3 a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.area .what { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin: 0 0 0.6rem; line-height: 1.4; }
+.spark svg { width: 100%; height: auto; display: block; overflow: visible; }
+.spark .s-line { fill: none; stroke: var(--ink); stroke-width: 1.8; stroke-linejoin: round; }
+.spark .s-dot { fill: var(--ink); }
+.spark text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
+.spark text.v { fill: var(--ink); font-size: 14px; }
+
+/* ---------- conclusions ---------- */
+.conclusions { padding-left: 1.4rem; margin: 1rem auto 2rem; }
+.conclusions li { margin-bottom: 0.9rem; padding-left: 0.3rem; }
+.limits { font-size: 0.95rem; color: #444; border-top: 1px solid var(--line); padding-top: 1.2rem; }
+
+/* ---------- footer ---------- */
+footer { border-top: 1px solid var(--line); margin-top: 4rem; padding: 3rem 1.5rem 4rem; }
+footer .cols { max-width: var(--wide); margin: 0 auto; display: flex; justify-content: space-between; gap: 2rem; font-family: var(--sans); font-size: 0.9rem; line-height: 1.6; }
+
+/* ---------- appear on scroll ---------- */
+.reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+.reveal.visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+	html { scroll-behavior: auto; }
+	.reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* ---------- tablet / phone ---------- */
+@media (max-width: 860px) {
+	#topbar .chapters { display: none; }
+	.areas { grid-template-columns: 1fr; }
+	footer .cols { flex-direction: column; }
+}
+@media (max-width: 600px) {
+	body { font-size: 17px; }
+	.chapter { padding-top: 4.5rem; }
+}

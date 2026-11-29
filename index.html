@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>The Invisible Progress | Data visualization course</title>
+		<meta name="description" content="People live longer than ever before. This project follows life expectancy and child mortality from 1990 to 2021 and looks at three areas of human progress behind them: vaccination, nutrition and women's education.">
+		<meta name="author" content="Vincenzo Caia, Jéssica Martins, Marco Oggioni, Camilla Rossotti">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="theme-color" content="white">
+		<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+		<link type="text/css" rel="stylesheet" href="assets/style/project.css">
+
+		<script src="assets/script/script.js" defer></script>
+	</head>
+	<body>
+		<div id="topbar">
+			<div class="go_home">
+				<a href="https://dataviz-supsi.github.io/2026/" title="Go back home">← Data visualization course</a>
+			</div>
+			<ul class="chapters">
+				<li><a href="#life">Life</a></li>
+				<li><a href="#children">Children</a></li>
+				<li><a href="#vaccines">Vaccination</a></li>
+				<li><a href="#food">Nutrition</a></li>
+				<li><a href="#education">Education</a></li>
+				<li><a href="#findings">Conclusions</a></li>
+			</ul>
+			<div id="progress"></div>
+		</div>
+
+		<main>
+			<!-- ===== Header ===== -->
+			<header class="hero">
+				<p class="course">SUPSI · Data visualization course · 2026–2027</p>
+				<h1>The Invisible Progress</h1>
+				<h2>Why people live longer than ever before</h2>
+				<div class="hero-chart" id="hero-chart"></div>
+				<p class="hero-caption">Life expectancy at birth in the world, 1990–2021.</p>
+				<h3 class="authors">Vincenzo Caia, Jéssica Martins, Marco Oggioni, Camilla Rossotti</h3>
+				<a class="down" href="#life">↓ Scroll down</a>
+			</header>
+
+			<!-- ===== 1 Highlight: DV1 story ===== -->
+			<section class="chapter" id="life">
+				<a name="highlight"></a>
+				<p class="chapter-num reveal">1</p>
+				<h2 class="reveal">People live longer on every continent</h2>
+				<p class="reveal">
+					In 1990, a baby born in the world could expect to live 64 years on average. In 2021 this number was 70.9, almost seven years more. The trend is clear on every continent: life expectancy has been increasing everywhere. However, the growth is not the same across continents, and some continents have increased much more than others.
+				</p>
+				<div class="stats reveal">
+					<div class="stat" style="--c: var(--africa)">
+						<div class="value"><span class="count" data-to="9.6" data-decimals="1" data-prefix="+">+0.0</span></div>
+						<div class="label">years in Africa, the biggest increase</div>
+					</div>
+					<div class="stat" style="--c: var(--namerica)">
+						<div class="value"><span class="count" data-to="1.4" data-decimals="1" data-prefix="+">+0.0</span></div>
+						<div class="label">years in North America, the smallest increase</div>
+					</div>
+					<div class="stat">
+						<div class="value"><span class="count" data-to="16">0</span></div>
+						<div class="label">years of difference between Oceania (highest) and Africa (lowest) in 2021</div>
+					</div>
+				</div>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="story/3868061"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/story/3868061/thumbnail" width="100%" alt="Life expectancy at birth by continent and by country, 1990–2021" /></noscript></div>
+				</figure>
+				<div class="downloads wide">
+					<a href="assets/dataviz/protocols/01" title="Read visualization protocol">Read the visualization protocol</a>
+					<a href="assets/dataviz/dv1_life_expectancy.zip" title="Download dataset">↓ Download the dataset (38KB)</a>
+				</div>
+				<p class="reveal">
+					The map shows the same data for each country. Within each continent, the changes are also different from country to country, especially in Africa. However, one thing is very clear: the map in 1990 is much lighter than in 2021. So, for now, we can say that people can expect to live longer than ever before.
+				</p>
+			</section>
+
+			<!-- ===== 2 DV2: child mortality ===== -->
+			<section class="chapter" id="children">
+				<p class="chapter-num reveal">2</p>
+				<h2 class="reveal">But why?</h2>
+				<p class="reveal">
+					Life expectancy is directly related to child mortality. Since life expectancy is an average for all the people born in a specific year, when many children die very young, the average goes down a lot. For this reason, child mortality has a big effect on life expectancy.
+				</p>
+				<div class="stats reveal">
+					<div class="stat">
+						<div class="value"><span class="count" data-to="52">0</span><span class="sep">→</span><span class="count" data-to="7">0</span></div>
+						<div class="label">countries where more than 1 in 10 children died before age 5, in 1990 and in 2021</div>
+					</div>
+					<div class="stat">
+						<div class="value"><span class="count" data-to="0.81" data-decimals="2">0.00</span></div>
+						<div class="label">correlation between the fall in child mortality and the increase in life expectancy, by country</div>
+					</div>
+				</div>
+				<p class="reveal">
+					Fortunately, child mortality has been decreasing over the years, and the countries where child mortality fell the most are also the ones where life expectancy increased the most.
+				</p>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="visualisation/31025607"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31025607/thumbnail" width="100%" alt="Child mortality and life expectancy by country, 1990–2021" /></noscript></div>
+				</figure>
+				<div class="downloads wide">
+					<a href="assets/dataviz/protocols/02" title="Read visualization protocol">Read the visualization protocol</a>
+					<a href="assets/dataviz/dv2_child_mortality.zip" title="Download dataset">↓ Download the dataset (76KB)</a>
+				</div>
+			</section>
+
+			<!-- ===== Three areas ===== -->
+			<section class="chapter" id="why">
+				<h2 class="reveal">Three areas of progress</h2>
+				<p class="reveal">
+					Of course, the increase in life expectancy is not explained only by child mortality, but child mortality had a big impact, and focusing on this relationship makes it easier to understand why this has been happening. That is why we focus on three main areas of progress that are linked to this change: vaccination, nutrition and women's education. The small charts show the world average for each one.
+				</p>
+				<div class="areas wide reveal">
+					<div class="area">
+						<h3><a href="#vaccines">3. Vaccination</a></h3>
+						<p class="what">One-year-olds vaccinated against diphtheria, tetanus and whooping cough</p>
+						<div class="spark" data-start="1990" data-unit="%" data-label="World vaccine coverage, 76% in 1990, 81% in 2021" data-values="76,71,69,69,72,72,72,71,71,71,72,72,72,74,76,77,78,78,81,83,83,84,84,84,84,85,86,86,86,86,83,81"></div>
+					</div>
+					<div class="area">
+						<h3><a href="#food">4. Nutrition</a></h3>
+						<p class="what">People suffering from hunger (lower is better)</p>
+						<div class="spark" data-start="2001" data-unit="%" data-label="World share of people suffering from hunger, 12.8% in 2001, 8.8% in 2021" data-values="12.8,13.0,12.7,12.6,12.0,11.0,10.0,9.3,9.1,8.7,8.2,8.1,7.9,7.5,7.7,7.6,7.1,7.3,7.5,8.5,8.8"></div>
+					</div>
+					<div class="area">
+						<h3><a href="#education">5. Women's education</a></h3>
+						<p class="what">Average years of school of women aged 25 and older</p>
+						<div class="spark" data-start="1990" data-label="World average years of school of women, 5.4 in 1990, 8.4 in 2021" data-values="5.4,5.5,5.61,5.72,5.83,5.95,6.08,6.22,6.35,6.47,6.57,6.65,6.73,6.8,6.88,6.92,7.01,7.08,7.16,7.25,7.34,7.43,7.5,7.54,7.61,7.68,7.75,7.84,7.94,8.07,8.27,8.37"></div>
+					</div>
+				</div>
+			</section>
+
+			<!-- ===== 3 DV3: vaccination ===== -->
+			<section class="chapter" id="vaccines">
+				<p class="chapter-num reveal">3</p>
+				<h2 class="reveal">Vaccination</h2>
+				<p class="reveal">
+					Measles, diphtheria, tetanus and whooping cough are four examples of diseases that killed millions of children in the past. Because of that, vaccination has a crucial role in directly protecting children from these diseases.
+				</p>
+				<p class="reveal">
+					The first chart shows the share of one-year-olds who received all three doses of the DTP vaccine (diphtheria, tetanus and whooping cough). This indicator is used all over the world to measure how many children are being vaccinated. In 1990, 76% of one-year-olds in the world had the three doses, and in 2019 it was 86%. It may not look like a big change, but every percentage point actually means millions of children. Africa was the continent that improved the most, and in general it is easy to see how the chart gets darker over time: more children vaccinated every year. This is a clear sign of progress.
+				</p>
+				<div class="stats reveal">
+					<div class="stat">
+						<div class="value"><span class="count" data-to="76" data-suffix="%">0%</span><span class="sep">→</span><span class="count" data-to="86" data-suffix="%">0%</span></div>
+						<div class="label">one-year-olds vaccinated in the world, 1990 and 2019</div>
+					</div>
+					<div class="stat">
+						<div class="value"><span class="count" data-to="90" data-prefix="−" data-suffix="%">−0%</span></div>
+						<div class="label">measles cases per million people in the world, 1990 to 2021</div>
+					</div>
+				</div>
+				<p class="reveal">
+					But are vaccines really that important, and do they have a real impact? <a href="https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years" title="WHO, 2024">Research</a> estimated that vaccines saved about 154 million lives in the last 50 years, most of them babies, and that 40% of the fall in infant deaths in the world in this period is due to vaccination, more than half in Africa.
+				</p>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="visualisation/31033955"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31033955/thumbnail" width="100%" alt="Vaccine coverage of one-year-olds, 1990–2021" /></noscript></div>
+				</figure>
+				<p class="reveal">
+					The second chart, on the other hand, gets lighter over time. Measles cases fell at the same time as vaccination increased, which shows the effect vaccines can have on these diseases. Measles spreads very easily, and its vaccine is the one that saved the most lives. In 1990 there were about 260 reported cases per million people in the world, and in 2021 fewer than 20. This is a fall of more than 90%.
+				</p>
+				<p class="reveal">
+					But the heatmap also shows something worrying. Around 2018–2019, measles came back in Africa, Europe and Oceania, in places where fewer children had been vaccinated in the previous years. Then in 2020–2021, with COVID-19, vaccination dropped in the whole world. When fewer children are vaccinated, the disease has space to come back. (The very low numbers of 2020–2021 are partly because fewer cases were tested and reported during the pandemic.)
+				</p>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="visualisation/31034012"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31034012/thumbnail" width="100%" alt="Reported measles cases per million people, 1990–2021" /></noscript></div>
+				</figure>
+				<div class="downloads wide">
+					<a href="assets/dataviz/protocols/03" title="Read visualization protocol">Read the visualization protocol</a>
+					<a href="assets/dataviz/dv3_vaccination.zip" title="Download dataset">↓ Download the dataset (4KB)</a>
+				</div>
+			</section>
+
+			<!-- ===== 4 DV4: nutrition ===== -->
+			<section class="chapter" id="food">
+				<p class="chapter-num reveal">4</p>
+				<h2 class="reveal">Nutrition</h2>
+				<p class="reveal">
+					A child who does not eat enough grows less, gets weaker and has a weaker immune system, so a normal infection, like diarrhoea or pneumonia, can become deadly. Because of that, nutrition has a big role in child survival.
+				</p>
+				<p class="reveal">
+					This chart works the other way around compared to the previous ones: it shows the share of people suffering from hunger, so here a line going down is good news. Between 2001 and 2017, hunger in the world fell from 12.8% to 7.1%, almost half. Asia and South America were the continents that improved the most, and since more than half of the world's population lives in Asia, this means many millions of people who stopped going hungry.
+				</p>
+				<div class="stats reveal">
+					<div class="stat">
+						<div class="value"><span class="count" data-to="12.8" data-decimals="1" data-suffix="%">0.0%</span><span class="sep">→</span><span class="count" data-to="7.1" data-decimals="1" data-suffix="%">0.0%</span></div>
+						<div class="label">people suffering from hunger in the world, 2001 and 2017</div>
+					</div>
+					<div class="stat">
+						<div class="value"><span class="count" data-to="63">0</span><span class="sep">vs</span><span class="count" data-to="78">0</span></div>
+						<div class="label">years of life expectancy in countries where more than 15% of people are hungry vs less than 2.5% (2021)</div>
+					</div>
+				</div>
+				<p class="reveal">
+					But is hunger really connected with how long people live? <a href="https://www.who.int/health-topics/child-growth" title="WHO, Child growth">Research</a> estimated that around 45% of deaths of children under 5 are linked to undernutrition. Our data shows the same link: in 2021, in countries where more than 15% of people were hungry, life expectancy was 63 years on average, while in countries where less than 2.5% were hungry it was 78 years. Almost 15 years of difference.
+				</p>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="visualisation/31026785"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31026785/thumbnail" width="100%" alt="Share of people suffering from hunger, 2001–2021" /></noscript></div>
+				</figure>
+				<div class="downloads wide">
+					<a href="assets/dataviz/protocols/04" title="Read visualization protocol">Read the visualization protocol</a>
+					<a href="assets/dataviz/dv4_nutrition.zip" title="Download dataset">↓ Download the dataset (1KB)</a>
+				</div>
+				<p class="reveal">
+					But the chart also shows something worrying. After 2017 the line goes up again: in the world, hunger rose to 8.8% in 2021, and in Africa it was already rising since 2015 (from 16.0% to 18.7%). COVID-19 made things worse in 2020–2021, but it was not the only reason. The regions where hunger is rising are <a href="https://www.fao.org/newsroom/detail/beating-hunger-through-social-protection--investments-and-resilience--fao-chief-economist/en" title="FAO, 2025">often hit by conflicts, extreme weather and economic crises at the same time</a>.
+				</p>
+				<p class="reveal">
+					Even so, in 2021 the world was still better than in 2001. Progress is not guaranteed: it can stop, and it can even go backwards.
+				</p>
+			</section>
+
+			<!-- ===== 5 DV5: women's education ===== -->
+			<section class="chapter" id="education">
+				<p class="chapter-num reveal">5</p>
+				<h2 class="reveal">Women's education</h2>
+				<p class="reveal">
+					The third area is maybe the least obvious. What does a mother's education have to do with the survival of her child? Quite a lot.
+				</p>
+				<p class="reveal">
+					The chart shows the average years of school of women aged 25 and older. In 1990, a woman in the world had on average 5.4 years of school, and in 2021 it was 8.4, three years more. All the lines go up, and Africa (from 2.3 to 5.6 years) and Asia (from 3.5 to 7.2 years), the two continents that started lowest, were the ones that improved the most. Even so, in 2021 a woman in Africa still had less than half the years of school of a woman in Europe (12.3 years).
+				</p>
+				<div class="stats reveal">
+					<div class="stat">
+						<div class="value"><span class="count" data-to="5.4" data-decimals="1">0.0</span><span class="sep">→</span><span class="count" data-to="8.4" data-decimals="1">0.0</span></div>
+						<div class="label">average years of school of women in the world, 1990 and 2021</div>
+					</div>
+					<div class="stat">
+						<div class="value"><span class="count" data-to="6.8" data-decimals="1" data-suffix="%">0.0%</span><span class="sep">vs</span><span class="count" data-to="1.0" data-decimals="1" data-suffix="%">0.0%</span></div>
+						<div class="label">children who die before age 5 in countries where women have less than 5 vs 10 or more years of school (2021)</div>
+					</div>
+				</div>
+				<p class="reveal">
+					And is this really connected with child mortality? When we compare countries, the link is very clear: in 2021, in countries where women had less than 5 years of school, 6.8% of children died before age 5, while in countries where women had 10 years or more, only 1.0%. Almost seven times less.
+				</p>
+				<figure class="chart wide reveal">
+					<div class="flourish-embed flourish-chart" data-src="visualisation/31032672"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31032672/thumbnail" width="100%" alt="Average years of schooling of women, 1990–2021" /></noscript></div>
+				</figure>
+				<div class="downloads wide">
+					<a href="assets/dataviz/protocols/05" title="Read visualization protocol">Read the visualization protocol</a>
+					<a href="assets/dataviz/dv5_women_education.zip" title="Download dataset">↓ Download the dataset (2KB)</a>
+				</div>
+				<p class="reveal">
+					Of course, these countries are also different in other ways, like income, so this comparison alone does not prove that education is the cause. But <a href="https://www.healthdata.org/research-analysis/library/increased-educational-attainment-and-its-effect-child-mortality-175" title="Gakidou et al., The Lancet, 2010">research that took income into account</a> estimated that about half of the fall in child deaths between 1970 and 2009 is linked to more education among women. <a href="https://ies.keio.ac.jp/upload/20210625appliedabstract.pdf" title="Le, Ibuka and Nguyen, 2021">Studies of school reforms</a>, for example in Vietnam, also found that one extra year of school for mothers lowered the risk of child death.
+				</p>
+				<p class="reveal">
+					This makes sense: mothers who stayed longer at school tend to use health services more, vaccinate their children more and know more about hygiene and nutrition. So women's education is also connected with the two previous areas, because it helps vaccines and food reach the children who need them.
+				</p>
+			</section>
+
+			<!-- ===== Conclusions ===== -->
+			<section class="chapter" id="findings">
+				<h2 class="reveal">Conclusions</h2>
+				<ol class="conclusions reveal">
+					<li>Life expectancy increased on every continent between 1990 and 2021, and the continents that started lowest, like Africa, were the ones that gained the most years.</li>
+					<li>A big part of this increase comes from fewer children dying before age 5.</li>
+					<li>In the same period, more children were vaccinated, fewer people went hungry and women spent more years at school. These three areas are linked to the fall in child mortality.</li>
+					<li>But progress is not guaranteed. Measles came back where vaccination dropped, and hunger has been rising again since 2017 in the world, and since 2015 in Africa.</li>
+				</ol>
+				<p class="limits reveal">
+					Limitations: our charts show relationships between countries and continents, but they do not prove cause and effect. Many other factors, like income, clean water and access to medicine, also play a role. The period 1990–2021 was chosen because it is available in all the datasets. The hunger data only starts in 2001, so for nutrition the period is shorter. Also, the continent values are averages, and they can hide big differences between countries, as the map shows.
+				</p>
+			</section>
+		</main>
+
+		<footer>
+			<div class="cols">
+				<div>
+					<strong>The Invisible Progress</strong><br/>
+					Why people live longer than ever before<br/><br/>
+					Vincenzo Caia<br/>
+					Jéssica Martins<br/>
+					Marco Oggioni<br/>
+					Camilla Rossotti
+				</div>
+				<div>
+					<strong>SUPSI</strong><br/>
+					Bachelor in Data Science and Artificial Intelligence<br/>
+					Data visualization course<br/><br/>
+					Teacher: Giovanni Profeta<br/>
+					Academic year: 2026-2027
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

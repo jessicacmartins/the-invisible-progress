@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Life expectancy by continent | Data visualization course</title>
+		<meta name="description" content="Visualization protocol - Life expectancy by continent, 1990-2021">
+		<meta name="author" content="Vincenzo Caia, Jéssica Martins, Marco Oggioni, Camilla Rossotti">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="theme-color" content="black">
+		<meta name="msapplication-navbutton-color" content="black">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black">
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">
+	</head>
+	<body>
+		<div id="topbar">
+			<nav>
+				<div class="go_home">
+					<a href="../../../../" title="Go back home">
+						<span>←</span>
+						<span>Data visualization course</span>
+					</a>
+				</div>
+			</nav>
+		</div>
+		<main style="width: 100%;">
+			<header class="protocol">
+				<span>
+					<a href="../../../../" title="Go back">← Back</a>
+				</span>
+				<h1>Life expectancy at birth by continent and by country, 1990–2021</h1>
+				<h2>Visualization protocol</h2>
+			</header>
+			<article>
+				<section>
+					<h4>Timestamp</h4>
+					<p>29 November 2026</p><br/>
+
+					<h4>Data source</h4>
+					<p><a href="https://ourworldindata.org/grapher/life-expectancy">Our World in Data – Life expectancy (based on UN World Population Prospects 2024)</a></p>
+					<p><a href="https://ourworldindata.org/grapher/continents-according-to-our-world-in-data">Our World in Data – Continents</a> and <a href="https://github.com/owid/co2-data">Our World in Data – Population</a></p><br/>
+
+					<h4>Dataset</h4>
+					<p>
+						<a href="../../dv1_life_expectancy.zip">Download the dataset and the metadata</a>
+					</p><br/>
+
+					<h4>Protocol</h4>
+					<ol style="font-size: 1.3rem;">
+						<li><strong>Download.</strong> The "Life expectancy" dataset was downloaded from Our World in Data as a CSV file.</li>
+						<li><strong>Period.</strong> Only the years 1990–2021, the common period of the project, were kept.</li>
+						<li><strong>World.</strong> The "World" values were taken directly from the dataset.</li>
+						<li><strong>Countries.</strong> Only real countries (rows with a three-letter code) were kept, and each one was assigned to its continent.</li>
+						<li><strong>Continents.</strong> Each continent was calculated as an average of its countries, weighted by population.</li>
+						<li><strong>Check.</strong> The data was checked for missing values (7 regions × 32 years).</li>
+						<li><strong>Save.</strong> The clean data was saved as TSV files with a metadata file and zipped together.</li>
+						<li><strong>Line chart.</strong> A line chart was built in Flourish, with one line per continent and the world as a black dashed line.</li>
+						<li><strong>Map.</strong> A world map was built in Flourish, with a fixed colour scale (45–85 years) and a slider to move through the years.</li>
+						<li><strong>COVID-19.</strong> The years 2020–2021 were shaded to explain the drop in life expectancy at the end of the period.</li>
+						<li><strong>Story.</strong> The line chart and the map were combined in a Flourish story with two slides.</li>
+					</ol>
+				</section>
+			</article>
+		</main>
+	</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>Child mortality and life expectancy | Data visualization course</title>
+		<meta name="description" content="Visualization protocol - Child mortality and life expectancy by country, 1990-2021">
+		<meta name="author" content="Vincenzo Caia, Jéssica Martins, Marco Oggioni, Camilla Rossotti">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="theme-color" content="black">
+		<meta name="msapplication-navbutton-color" content="black">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black">
+		<link type="text/css" rel="stylesheet" href="../../../style/style.css">
+	</head>
+	<body>
+		<div id="topbar">
+			<nav>
+				<div class="go_home">
+					<a href="../../../../" title="Go back home">
+						<span>←</span>
+						<span>Data visualization course</span>
+					</a>
+				</div>
+			</nav>
+		</div>
+		<main style="width: 100%;">
+			<header class="protocol">
+				<span>
+					<a href="../../../../" title="Go back">← Back</a>
+				</span>
+				<h1>Child mortality and life expectancy by country, 1990–2021</h1>
+				<h2>Visualization protocol</h2>
+			</header>
+			<article>
+				<section>
+					<h4>Timestamp</h4>
+					<p>24 November 2026</p><br/>
+
+					<h4>Data source</h4>
+					<p><a href="https://ourworldindata.org/grapher/child-mortality">Our World in Data – Child mortality rate (Gapminder; UN Inter-agency Group for Child Mortality Estimation)</a></p>
+					<p><a href="https://ourworldindata.org/grapher/life-expectancy">Our World in Data – Life expectancy (UN World Population Prospects 2024)</a></p>
+					<p><a href="https://ourworldindata.org/grapher/continents-according-to-our-world-in-data">Our World in Data – Continents</a> and <a href="https://github.com/owid/co2-data">Our World in Data – Population</a></p><br/>
+
+					<h4>Dataset</h4>
+					<p>
+						<a href="../../dv2_child_mortality.zip">Download the dataset and the metadata</a>
+					</p><br/>
+
+					<h4>Protocol</h4>
+					<ol style="font-size: 1.3rem;">
+						<li><strong>Download.</strong> The "Child mortality rate" dataset was downloaded from Our World in Data, and the life expectancy data of the first visualization was reused.</li>
+						<li><strong>Filter.</strong> Only real countries and the years 1990–2021 were kept.</li>
+						<li><strong>Join.</strong> The two datasets were joined by country and year, and the continent and population of each country were added.</li>
+						<li><strong>Complete countries.</strong> Only the 199 countries with data for all 32 years were kept, so the animation has no gaps.</li>
+						<li><strong>Check.</strong> The data was checked for missing values.</li>
+						<li><strong>Save.</strong> The clean data was saved as a TSV file with a metadata file and zipped together.</li>
+						<li><strong>Correlation.</strong> The correlation between the drop in child mortality and the gain in life expectancy was calculated (0.81).</li>
+						<li><strong>Chart.</strong> An animated scatter plot was built in Flourish, with one circle per country, coloured by continent and sized by population.</li>
+						<li><strong>Scale.</strong> A linear scale was used for child mortality, because it is easier to read than a logarithmic one.</li>
+					</ol>
+				</section>
+			</article>
+		</main>
+	</body>
+</html>
