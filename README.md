@@ -4,7 +4,7 @@ Teacher Giovanni Profeta
 
 
 # The Invisible Progress
-Authors: [Vincenzo Caia](https://github.com/USERNAME), [Jéssica Martins](https://github.com/jessicacmartins), [Marco Oggioni](https://github.com/USERNAME), [Camilla Rossotti](https://github.com/USERNAME)
+Authors: [Vincenzo Caia](https://github.com/VincenzoCaia), [Jéssica Martins](https://github.com/jessicacmartins), [Marco Oggioni](https://github.com/Marck7788), [Camilla Rossotti](https://github.com/camillarossotti05-dotcom)
 
 [The Invisible Progress](https://jessicacmartins.github.io/the-invisible-progress/)
 
