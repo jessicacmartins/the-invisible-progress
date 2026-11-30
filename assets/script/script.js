@@ -1,11 +1,4 @@
-// =========================================================
-// The Invisible Progress — page interactions
-// 1. hero line (world life expectancy 1990–2021) drawn on load
-// 2. sections fade in on scroll
-// 3. key numbers count up when they appear
-// 4. top bar: active chapter + reading progress
-// 5. small world lines for the three areas (vaccination, nutrition, education)
-// =========================================================
+// The Invisible Progress - page interactions (header line, fade-in, counters, top bar, small lines)
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 

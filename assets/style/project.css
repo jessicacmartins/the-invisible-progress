@@ -1,9 +1,4 @@
-/* =========================================================
-   The Invisible Progress — page style
-   Simple, white, newspaper-like. Charts are Flourish embeds.
-   Colours come from the charts: black for World,
-   the continent colours where a number is about a continent.
-   ========================================================= */
+/* The Invisible Progress - page style. Charts are Flourish embeds. */
 
 :root {
 	--ink: #1b1b1b;

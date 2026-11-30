@@ -111,7 +111,10 @@ for col, name in [("dtp3_coverage", "flourish_heatmap_dtp3.csv"), ("measles_per_
     # One invisible separator row after "World", so the world row stands apart from the continents.
     # Its value is below every colour step, and that step is white in Flourish.
     sep = pd.DataFrame({"region": [" "], "year": [YEAR_START], col: [0 if col == "dtp3_coverage" else -1], "year_label": [""]})
-    h = pd.concat([h[h["region"] == "World"], sep, h[h["region"] != "World"]], ignore_index=True)
+    # continents in alphabetical order (World first, then the gap)
+    h["region"] = h["region"].astype(str)
+    rest = h[h["region"] != "World"].sort_values(["region", "year"], kind="stable")
+    h = pd.concat([h[h["region"] == "World"], sep, rest], ignore_index=True)
     h.to_csv(OUT_DIR / name, index=False)
 (OUT_DIR / "metadata.txt").write_text(f"""Vaccination and measles by continent ({YEAR_START}-{YEAR_END})
 -

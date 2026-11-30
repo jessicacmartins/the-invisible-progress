@@ -38,7 +38,7 @@ All the data was downloaded from [Our World in Data](https://ourworldindata.org)
 | Women's education | [Average years of schooling among women](https://ourworldindata.org/grapher/mean-years-of-schooling-female) | UNDP, Human Development Report 2025 |
 | Regions and population | [Continents according to OWID](https://ourworldindata.org/grapher/continents-according-to-our-world-in-data), [population by country](https://github.com/owid/co2-data) | Our World in Data |
 
-For the text of the page we also used some studies, linked directly in the page: the WHO study on lives saved by vaccines (2024), WHO data on undernutrition and child deaths, the FAO report on hunger (2025) and the study by Gakidou et al. in *The Lancet* (2010) on women's education and child mortality.
+For the text of the page we also used some studies, linked directly in the page: the WHO study on lives saved by vaccines (2024), WHO data on undernutrition and child deaths, the FAO report on hunger (2025), the WHO page on measles (95% of children need two doses to prevent outbreaks), [Our World in Data on measles vaccination](https://ourworldindata.org/grapher/share-of-children-vaccinated-against-measles) and the study by Gakidou et al. in *The Lancet* (2010) on women's education and child mortality.
 
 [Main datasource](https://ourworldindata.org)
 
@@ -75,7 +75,7 @@ The numbers we quote in the text that are not in the charts (for example the cor
 
 
 ## Data visualizations
-All the charts were made in [Flourish](https://flourish.studio) and we tried to keep the same style in all of them: the same colour for each continent (tested for colour blindness), the world always as a black dashed line, the same period and the same font. On the line charts, 2020–2021 is shaded and marked as COVID-19. The small line at the top of the page is not a Flourish chart, it is drawn with JavaScript (`assets/script/script.js`) using the world values of the DV1 dataset.
+All the charts were made in [Flourish](https://flourish.studio) and we tried to keep the same style in all of them: the same colour for each continent (tested for colour blindness), the world always as a black dashed line, the same period and the same font. On the line charts for life expectancy and hunger, 2020–2021 is shaded and marked as COVID-19, and each line has the name of its continent at the end. In the heatmaps, the continents are in alphabetical order. The small line at the top of the page is not a Flourish chart, it is drawn with JavaScript (`assets/script/script.js`) using the world values of the DV1 dataset.
 
 ### 1. Life expectancy at birth by continent and by country, 1990–2021
 This one is a Flourish story with two views. First a line chart with one line per continent, and then a map of all the countries with a slider to move through the years. Life expectancy went up on every continent, Africa gained the most (+9.6 years) and North America the least (+1.4 years). On the map it is easy to see that the differences between countries are still very big.
@@ -108,7 +108,7 @@ A line chart with the average years of school of women aged 25 and older. Here a
 - Life expectancy went up on every continent between 1990 and 2021, and the continents that started lowest were the ones that gained the most.
 - A big part of this comes from fewer children dying before age 5. The countries where child mortality fell the most also gained the most years of life (correlation 0.81).
 - In the same period more children were vaccinated, fewer people went hungry and women spent more years at school. The link with child mortality is very clear for education: in 2021, 6.8% of children died before age 5 in countries where women had less than 5 years of school, and only 1.0% where they had 10 years or more.
-- But progress is not guaranteed. Measles came back where vaccination dropped, and hunger has been going up again since 2017.
+- But progress is not guaranteed. Measles came back where too few children were vaccinated, and hunger has been going up again since 2017.
 
 
 ## Next steps
@@ -118,6 +118,3 @@ Some ideas to continue the project:
 
 - Look at other areas, like clean water and sanitation, or access to doctors.
 - Update the charts with the years after 2021, to see if measles and hunger keep going up.
-
-## Use of AI
-We used an AI assistant (Claude) as a tool during the project, mainly to help with the Python code, the Flourish settings and the English of the texts. The topic, the questions, the choice of the data, the design decisions and the final texts were discussed and reviewed by us.

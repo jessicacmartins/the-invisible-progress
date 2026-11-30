@@ -111,7 +111,7 @@ country
 Country name
 
 iso_code
-ISO 3166-1 alpha-3 country code (used by Tableau to place the country on the map)
+ISO 3166-1 alpha-3 country code (used by Flourish to place the country on the map)
 
 continent
 Continent as defined by Our World in Data
