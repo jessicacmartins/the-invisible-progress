@@ -119,3 +119,5 @@ Some ideas to continue the project:
 - Look at other areas, like clean water and sanitation, or access to doctors.
 - Update the charts with the years after 2021, to see if measles and hunger keep going up.
 
+## Use of AI
+We used an AI assistant (Claude) as a tool during the project, mainly to help with the Python code, the Flourish settings and the English of the texts. The topic, the questions, the choice of the data, the design decisions and the final texts were discussed and reviewed by us.
