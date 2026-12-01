@@ -20,6 +20,8 @@ function drawHero() {
 	box.innerHTML = `
 	<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="World life expectancy rose from 64.0 years in 1990 to 70.9 years in 2021">
 		<line x1="${x0}" x2="${x1}" y1="${bottom}" y2="${bottom}" stroke="#dedede"/>
+		<!-- NEW: shaded area for 2020-2021, drawn before the line so the data line stays on top -->
+		<rect class="hl-label hl-covid" x="${x(covid)}" y="${top - 6}" width="${x(last) - x(covid)}" height="${bottom - (top - 6)}"/>
 		<polyline class="hl-line" points="${pts.join(" ")}"/>
 		<circle class="hl-dot" cx="${x(0)}" cy="${y(WORLD_LE[0])}" r="4"/>
 		<circle class="hl-dot" cx="${x(last)}" cy="${y(WORLD_LE[last])}" r="4"/>
@@ -28,8 +30,8 @@ function drawHero() {
 		<text class="hl-label hl-big" x="${x(0) - 12}" y="${y(WORLD_LE[0]) - 14}" text-anchor="middle">64.0</text>
 		<text class="hl-label hl-big" x="${x(last) + 22}" y="${y(WORLD_LE[last]) + 34}" text-anchor="start">70.9</text>
 		<text class="hl-label" x="${x(last) + 22}" y="${y(WORLD_LE[last]) + 54}" text-anchor="start">years</text>
-		<line class="hl-label hl-covid" x1="${x(covid)}" x2="${x(covid)}" y1="${bottom}" y2="${top - 6}"/>
-		<text class="hl-label" x="${x(covid)}" y="${top - 14}" text-anchor="middle">COVID-19</text>
+		<!-- NEW: COVID-19 label centered on the shaded area (the dashed <line> was removed) -->
+		<text class="hl-label" x="${(x(covid) + x(last)) / 2}" y="${top - 14}" text-anchor="middle">COVID-19</text>
 	</svg>`;
 
 	const line = box.querySelector(".hl-line");
