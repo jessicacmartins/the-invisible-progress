@@ -56,7 +56,8 @@ img { max-width: 100%; height: auto; }
 .hero-chart .hl-line { fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
 .hero-chart .hl-dot { fill: var(--ink); opacity: 0; transition: opacity .4s ease 2.2s; }
 .hero-chart .hl-label { font-family: var(--sans); font-size: 13px; fill: var(--muted); opacity: 0; transition: opacity .6s ease 2.3s; }
-.hero-chart .hl-covid { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 4; fill: none; }
+/* NEW: shaded area for the COVID-19 years, instead of a dashed line */
+.hero-chart .hl-covid { fill: var(--muted); fill-opacity: 0.15; stroke: none; }
 .hero-chart .hl-big { font-family: var(--serif); font-size: 28px; fill: var(--ink); }
 .hero-chart.drawn .hl-dot, .hero-chart.drawn .hl-label { opacity: 1; }
 .hero-caption { font-family: var(--sans); font-size: 0.85rem; color: var(--muted); margin: 0 0 2.5rem; }
