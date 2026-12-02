@@ -75,7 +75,7 @@ The numbers we quote in the text that are not in the charts (for example the cor
 
 
 ## Data visualizations
-All the charts were made in [Flourish](https://flourish.studio) and we tried to keep the same style in all of them: the same colour for each continent (tested for colour blindness), the world always as a black dashed line, the same period and the same font. On the line charts for life expectancy and hunger, 2020–2021 is shaded and marked as COVID-19, and each line has the name of its continent at the end. In the heatmaps, the continents are in alphabetical order. The small line at the top of the page is not a Flourish chart, it is drawn with JavaScript (`assets/script/script.js`) using the world values of the DV1 dataset.
+All the charts were made in [Flourish](https://flourish.studio) and we tried to keep the same style in all of them: the same colour for each continent (tested for colour blindness), the world always as a black dashed line drawn on top of the other lines, the same period and the same font. On the line charts for life expectancy and hunger, 2020–2021 is shaded and marked as COVID-19, and each line has the name of its continent at the end. In the heatmaps, the continents are in alphabetical order. The small line at the top of the page is not a Flourish chart, it is drawn with JavaScript (`assets/script/script.js`) using the world values of the DV1 dataset.
 
 ### 1. Life expectancy at birth by continent and by country, 1990–2021
 This one is a Flourish story with two views. First a line chart with one line per continent, and then a map of all the countries with a slider to move through the years. Life expectancy went up on every continent, Africa gained the most (+9.6 years) and North America the least (+1.4 years). On the map it is easy to see that the differences between countries are still very big.
@@ -83,7 +83,7 @@ This one is a Flourish story with two views. First a line chart with one line pe
 [<img src="assets/images/dv1.png" width="800" alt="Life expectancy at birth by continent, 1990–2021">]()
 
 ### 2. Child mortality and life expectancy by country, 1990–2021
-An animated scatter plot where each circle is a country and its size is the population. Child mortality is on the horizontal axis and life expectancy on the vertical one, so when you press play the circles move up and to the left. In 1990 there were 52 countries where more than 1 child in 10 died before age 5, in 2021 only 7.
+An animated scatter plot where each circle is a country and its size is the population. Child mortality is on the horizontal axis and life expectancy on the vertical one, so when you press play the circles move up and to the left. The horizontal axis stops at 25%, so the crowded left side is easier to read; a few countries above 25%, mostly in the 1990s, fall outside the chart. In 1990 there were 52 countries where more than 1 child in 10 died before age 5, in 2021 only 7.
 
 [<img src="assets/images/dv2.png" width="800" alt="Child mortality and life expectancy by country, 1990–2021">]()
 
