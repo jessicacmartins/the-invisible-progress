@@ -98,29 +98,29 @@ function watchChapters() {
 
 
 // ---------- 5. small lines for the three areas ----------
-// data-values: World values, one per year, from data/processed/dv3, dv4, dv5
+// data-values: change of the World value since the first year with data, in %
+// (data/processed/dv3, dv4, dv5). All three use the same x (1990-2021) and y (-10% to +60%) scale.
 function drawSparks() {
+	const X0 = 1990, X1 = 2021, LO = -10, HI = 60;
+	const W = 260, H = 130, l = 4, r = 214, t = 10, b = 106;
+	const x = yr => l + (r - l) * (yr - X0) / (X1 - X0);
+	const y = d => b - (b - t) * (d - LO) / (HI - LO);
+	const fmt = d => (d > 0 ? "+" : d < 0 ? "−" : "") + Math.abs(Math.round(d)) + "%";
 	document.querySelectorAll(".spark").forEach(el => {
 		const v = el.dataset.values.split(",").map(Number);
-		const y0 = +el.dataset.start, unit = el.dataset.unit || "";
-		const W = 260, H = el.dataset.markMin ? 108 : 90, l = 4, r = 220, t = 14, b = 66;
-		const lo = Math.min(...v), hi = Math.max(...v);
-		const x = i => l + (r - l) * i / (v.length - 1);
-		const y = d => b - (b - t) * (d - lo) / (hi - lo || 1);
-		const last = v.length - 1;
-		const fmt = d => (Number.isInteger(d) ? d : d.toFixed(1)) + unit;
+		const y0 = +el.dataset.start, last = v.length - 1;
+		const pts = v.map((d, i) => x(y0 + i).toFixed(1) + "," + y(d).toFixed(1)).join(" ");
 		el.innerHTML = `
 		<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${el.dataset.label}">
-			<polyline class="s-line" points="${v.map((d, i) => x(i).toFixed(1) + "," + y(d).toFixed(1)).join(" ")}"/>
-			<circle class="s-dot" cx="${x(0)}" cy="${y(v[0])}" r="3"/>
-			<circle class="s-dot" cx="${x(last)}" cy="${y(v[last])}" r="3"/>
-			<text class="v" x="${x(last) + 8}" y="${y(v[last]) + 5}">${fmt(v[last])}</text>
-			<text x="${x(0)}" y="${H - 4}">${y0}</text>
-			<text x="${x(last)}" y="${H - 4}" text-anchor="middle">${y0 + last}</text>
-			<text class="v" x="${x(0)}" y="${y(v[0]) + (y(v[0]) < 30 ? 18 : -8)}">${fmt(v[0])}</text>
-			${el.dataset.markMin ? (() => { const m = v.indexOf(lo); return `
-			<circle class="s-dot" cx="${x(m)}" cy="${y(lo)}" r="3"/>
-			<text x="${x(m)}" y="${y(lo) + 17}" text-anchor="middle">lowest: ${fmt(lo)} in ${y0 + m}</text>`; })() : ""}
+			<line class="s-zero" x1="${l}" x2="${r}" y1="${y(0)}" y2="${y(0)}"/>
+			<text x="${r}" y="${y(0) + 14}" text-anchor="end">0%</text>
+			<polyline class="s-line" points="${pts}"/>
+			<circle class="s-dot" cx="${x(y0)}" cy="${y(v[0])}" r="3"/>
+			<circle class="s-dot" cx="${x(y0 + last)}" cy="${y(v[last])}" r="3"/>
+			<text class="v" x="${x(y0 + last) + 8}" y="${y(v[last]) + 5}">${fmt(v[last])}</text>
+			<text x="${x(X0)}" y="${H - 4}">${X0}</text>
+			${y0 !== X0 ? `<text x="${x(y0)}" y="${H - 4}" text-anchor="middle">${y0}</text>` : ""}
+			<text x="${x(X1)}" y="${H - 4}" text-anchor="middle">${X1}</text>
 		</svg>`;
 	});
 }
