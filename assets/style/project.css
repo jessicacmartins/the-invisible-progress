@@ -81,6 +81,19 @@ img { max-width: 100%; height: auto; }
 	padding-bottom: 0.2rem;
 	margin-bottom: 0.8rem;
 }
+
+.subchapter-num {
+	display: inline-block;
+	font-family: var(--sans);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--muted);
+	border-bottom: 1.5px solid var(--line);
+	padding-bottom: 0.15rem;
+	margin-bottom: 0.6rem;
+}
 .chapter h2 {
 	font-weight: 600; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.15;
 	margin-top: 0; margin-bottom: 1.4rem;
