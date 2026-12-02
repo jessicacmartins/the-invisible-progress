@@ -113,13 +113,15 @@ img { max-width: 100%; height: auto; }
 
 
 
-
-
 .chapter h2 {
 	font-weight: 600; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.15;
 	margin-top: 0; margin-bottom: 1.4rem;
+	text-align: center;
 }
-.chapter p { margin-top: 0; margin-bottom: 1.1rem; }
+.chapter p {
+	margin-top: 0; margin-bottom: 1.1rem;
+	text-align: center;
+}
 .chapter p a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- key numbers ---------- */
