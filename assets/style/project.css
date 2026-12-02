@@ -69,8 +69,11 @@ img { max-width: 100%; height: auto; }
 .chapter { padding: 6rem 1.5rem 2rem; border-top: 1px solid var(--line); }
 .chapter > * { max-width: var(--text); margin-left: auto; margin-right: auto; }
 .chapter > .wide { max-width: var(--wide); }
+
+
 .chapter-num {
 	display: inline-block;
+	width: fit-content;
 	font-family: var(--sans);
 	font-size: 0.85rem;
 	font-weight: 700;
@@ -84,16 +87,24 @@ img { max-width: 100%; height: auto; }
 
 .subchapter-num {
 	display: inline-block;
+	width: fit-content;
 	font-family: var(--sans);
-	font-size: 0.8rem;
+	font-size: 0.78rem;
 	font-weight: 600;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
 	color: var(--muted);
-	border-bottom: 1.5px solid var(--line);
+	border-bottom: 1px solid var(--line);
 	padding-bottom: 0.15rem;
-	margin-bottom: 0.6rem;
+	margin-bottom: 0.65rem;
 }
+
+
+
+
+
+
+
 .chapter h2 {
 	font-weight: 600; font-size: clamp(1.8rem, 3.6vw, 2.5rem); line-height: 1.15;
 	margin-top: 0; margin-bottom: 1.4rem;
