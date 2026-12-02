@@ -66,7 +66,11 @@ img { max-width: 100%; height: auto; }
 .down:hover { color: var(--ink); }
 
 /* ---------- sections ---------- */
-.chapter { padding: 6rem 1.5rem 2rem; border-top: 1px solid var(--line); }
+.chapter {
+	padding: 6rem 1.5rem 2rem;
+	border-top: 1px solid var(--line);
+	text-align: center;
+}
 .chapter > * { max-width: var(--text); margin-left: auto; margin-right: auto; }
 .chapter > .wide { max-width: var(--wide); }
 
